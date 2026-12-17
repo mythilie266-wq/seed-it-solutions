@@ -52,8 +52,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
       "lastSolvedAt": "2026-12-17T15:10:56.277Z"
+    },
+    "Q0.16": {
+      "questionId": "Q0.16",
+      "title": "Zero Padded Integer Formatting",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.16-zero-padded-integer-formatting",
+      "lastSolvedAt": "2026-12-17T15:11:06.981Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T15:10:56.277Z"
+  "lastSynced": "2026-12-17T15:11:06.981Z"
 }
