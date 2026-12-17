@@ -1,2 +1,31 @@
-# seed-it-solutions
-Problem solving solutions &amp; level-by-level algorithmic tracks — Synced from SEED-IT Platform
+# SEED-IT Problem Solving Portfolio
+
+Automated problem solving portfolio & level-by-level algorithmic tracks synced from [SEED-IT Platform](https://seedit.site).
+
+## Progress & Statistics
+
+![Total Solved](https://img.shields.io/badge/Solved-3%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-0-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-3-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+
+### Languages Breakdown
+
+- **JAVA**: 3 solutions
+
+## Recent Activity
+
+| Date | Problem | Level | Category | Difficulty | Language | Solution |
+| :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-17 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) |
+| 2026-12-17 | [Q0.17 - Octal or Hexadecimal to Decimal](./Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal) |
+| 2026-12-17 | [Q0.15 - Float to Integer Truncation](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) | Level 1 | General | `Easy` | java | [View](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) |
+
+## Problem Index by Level
+
+<details open>
+<summary><b>Level 1 (3 Problems)</b></summary>
+
+- [Q0.9 — Print Integer with Explicit Sign](./Problems/Level-1/General/Q0.9-print-integer-with-explicit-sign) `Easy` · java
+- [Q0.15 — Float to Integer Truncation](./Problems/Level-1/General/Q0.15-float-to-integer-truncation) `Easy` · java
+- [Q0.17 — Octal or Hexadecimal to Decimal](./Problems/Level-1/General/Q0.17-octal-or-hexadecimal-to-decimal) `Easy` · java
+
+</details>
+
