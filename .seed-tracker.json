@@ -117,8 +117,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary",
       "lastSolvedAt": "2026-12-18T15:23:38.960Z"
+    },
+    "Q0.48": {
+      "questionId": "Q0.48",
+      "title": "Simple Arithmetic Expression Evaluator",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.48-simple-arithmetic-expression-evaluator",
+      "lastSolvedAt": "2026-12-18T15:23:48.832Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T15:23:38.961Z"
+  "lastSynced": "2026-12-18T15:23:48.832Z"
 }
